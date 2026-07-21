@@ -1,0 +1,13 @@
+.git
+node_modules
+.next
+public/dsfr
+npm-debug.log*
+Dockerfile
+.dockerignore
+.github
+docs
+tests
+*.md
+.env*
+coverage
