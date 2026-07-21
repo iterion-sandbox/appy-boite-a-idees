@@ -20,6 +20,9 @@
 # production
 /build
 
+# DSFR assets copied from node_modules by scripts/copy-dsfr.mjs
+/public/dsfr
+
 # misc
 .DS_Store
 *.pem

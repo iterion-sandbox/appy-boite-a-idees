@@ -1,21 +1,30 @@
 {
-  "name": "019f84a7-3de1-7269-a891-a84faf7b85b2",
+  "name": "boite-a-idees",
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "node scripts/copy-dsfr.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/copy-dsfr.mjs",
     "build": "next build",
-    "start": "next start"
+    "start": "next start -H 0.0.0.0 -p ${PORT:-8080}",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
+    "@gouvfr/dsfr": "^1.14.2",
     "next": "16.2.10",
+    "pg": "^8.22.0",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
   "devDependencies": {
     "@types/node": "^20",
+    "@types/pg": "^8.20.0",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "typescript": "^5"
+    "pg-mem": "^3.0.14",
+    "typescript": "^5",
+    "vitest": "^4.1.10"
   }
 }
